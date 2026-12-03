@@ -94,7 +94,7 @@ export const EXPERIENCE = [
     company: "Radix Company",
     companyUrl: "https://radixtechs.com/",
     description:
-      "Worked mainly with Angular and TypeScript on web applications and dashboards. Contributed to upgrading SalesScript from Angular 10 to Angular 19, improving existing code, integrating REST APIs and payment services, and developing dashboard features. Also worked with real-time functionality, analytics integrations, and the development team using Jira and Agile workflows.",
+      "As the frontend developer, implemented interfaces for web applications and dashboards using Angular and TypeScript. With no dedicated UI/UX designer on the team, created initial UI drafts and made interface design decisions based on project requirements before implementation. Also contributed to upgrading SalesScript from Angular 10 to Angular 19, integrating REST APIs and payment services, developing dashboard features, and working with real-time functionality, analytics integrations, Jira, and Agile workflows.",
   },
   {
     period: "February — March 2026",
@@ -110,7 +110,7 @@ export const EXPERIENCE = [
     company: "Radix Company",
     companyUrl: "https://radixtechs.com/",
     description:
-      "Contributed to frontend development using Angular, TypeScript, Angular Material, and Sass. Worked on user interfaces, API integration, and fixing application issues in collaboration with the development team.",
+      "Implemented project interfaces using Angular, TypeScript, Angular Material, and Sass. With no dedicated UI/UX designer on the team, created initial UI drafts and made interface design decisions based on project requirements before implementing them. Also worked on API integration and fixing application issues with the development team.",
   },
   {
     period: "February — May 2024",
@@ -197,6 +197,43 @@ export const CERTIFICATIONS = [
     name: "Learn CI/CD with GitHub Actions, Docker and TypeScript",
     issuer: "Boot.dev",
     image: "/certificates/bootdev-learn-ci-cd.png",
+  },
+] as const;
+
+// ─── UI/UX & Design Projects ────────────────────────────────
+export const DESIGN_PROJECTS = [
+  {
+    title: "Desainak — Home Designer Project",
+    type: "University UI/UX Design Project",
+    description:
+      "A home designer project presented as Figma designs only; it was not developed into a website or application.",
+    tools: ["Figma"],
+    figmaUrl:
+      "https://www.figma.com/design/uWLOME1c1SVW780s4Gpldj/Designak",
+    githubUrl: "",
+    designOnly: true,
+  },
+  {
+    title: "Wassilni — Carpooling Mobile App",
+    type: "University Team Project",
+    description:
+      "A university team project where I contributed UI/UX designs in Figma and participated in developing the application.",
+    tools: ["Figma", "Mobile app development"],
+    figmaUrl:
+      "https://www.figma.com/design/7D8aeBK74QCf5elBPkIhPW/Wassilni",
+    githubUrl: "https://github.com/Nama-Salameh/WassilniApp_Project",
+    designOnly: false,
+  },
+  {
+    title: "Starry Stay — Travel & Accommodation Booking",
+    type: "Frontend Training Project at Foothill Technology Solutions",
+    description:
+      "A frontend training project for which I designed the interfaces in Figma and developed the frontend using React and TypeScript.",
+    tools: ["Figma", "React", "TypeScript"],
+    figmaUrl:
+      "https://www.figma.com/design/L7CXtGogw7r7TSYQa1wjCf/Starry-Stay--Travel-and-accomodation-booking",
+    githubUrl: "https://github.com/Nama-Salameh/Starry-Stay",
+    designOnly: false,
   },
 ] as const;
 
